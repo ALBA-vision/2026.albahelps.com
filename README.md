@@ -2,6 +2,18 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+### Environment Variables
+
+Create a `.env.local` file in the root directory with the following:
+
+```env
+GOOGLE_AI_API_KEY=your_google_ai_api_key_here
+```
+
+You can get your API key from [Google AI Studio](https://makersuite.google.com/app/apikey).
+
+### Running the Development Server
+
 First, run the development server:
 
 ```bash
